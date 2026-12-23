@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Servlet demo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ"
+      crossorigin="anonymous"
+    />
+  </head>
+  <body>
+    <h1>This is the Servlet Demo</h1>
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+"
+      crossorigin="anonymous"
+    ></script>
+<br/>
+    <hr />
+    <div>
+      <a class="btn btn-primary" href="first">GETRequest - FirstServlet</a>
+    </div>
+    <br />
+    <div>
+      <form method="post" action="first">
+        <input class="btn btn-primary" type="submit" value="POSTRequest - FirstServlet" />
+      </form>
+    </div>
+    <hr />
+    <br/>
+    <hr/>
+    <div>
+   	  <a href = "second">GET Request - SecondServlet</a>
+   </div>
+   <br/>
+   <div>
+   	 <form method = "post" action = "second">
+   	 	<input type = "submit" value = "POSTRequest - SecondServlet"/>
+   	 </form>
+   </div>
+<hr/>
+<br/>
+  <div>
+  	 <form method = "post" action = "third">
+  	   Fruit : <input type = "text" name = "fruit"/><br/><br/>
+  	   <input type = "submit" value = "POSTRequest - ThirdServlet"/>
+  	 </form>
+  </div>
+<hr/>
+  <div>
+  	<form method = "post" action = "fruitdb">
+  	 Fruit : <input type = "text" name = "fruit"/><br/><br/>
+  	<input type = "submit" value = "Submit to FruitDb"/>
+  	</form>
+  </div>  
+<hr/>
+  <div>
+  	<form method = "post" action = "fruitdbxml">
+  	   Fruit : <input type = "text" name = "fruit"/><br/><br/>
+  	   <input type = "submit" value = "Submit to FruitDbXml"/>	
+  	</form>
+  </div>
+<hr/>
+	<div>
+		<form method = "post" action = "fruitdbbasic">
+  	 	Fruit : <input type = "text" name = "fruit"/><br/><br/>
+  		<input type = "submit" value = "Submit to FruitDbBasic"/>
+  	</form>
+	</div>
+<hr/>
+<a href = "goodbye">SignOut</a>
+</body>
+</html>
+    
+  </body>
+</html>
